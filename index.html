@@ -10,15 +10,7 @@
 <div class="container">
     <h1>🎤 Karaoke Night</h1>
 
-    <!-- ADMIN LOGIN -->
-    <div id="adminLogin">
-        <h2>Admin login</h2>
-        <input type="password" id="adminPass" placeholder="Unesi lozinku">
-        <button onclick="adminLogin()">Prijavi se kao admin</button>
-        <p id="adminMsg"></p>
-    </div>
-
-    <!-- GOST FORM -->
+    <!-- GOST SECTION -->
     <div id="guestSection">
         <h2>Prijava pjesme</h2>
         <form id="karaokeForm">
@@ -33,16 +25,24 @@
         <p id="guestMsg"></p>
     </div>
 
-    <!-- ADMIN SECTION -->
+    <!-- ADMIN LOGIN SECTION -->
+    <div id="adminLogin">
+        <h2>Admin login</h2>
+        <input type="password" id="adminPass" placeholder="Unesi lozinku">
+        <button type="button" id="adminBtn">Prijavi se kao admin</button>
+        <p id="adminMsg"></p>
+    </div>
+
+    <!-- ADMIN DASHBOARD SECTION -->
     <div id="adminSection" style="display:none;">
         <h2>Admin kontrola</h2>
-        <button id="toggleStatusBtn" onclick="toggleStatus()">Zatvori prijave</button>
-        <button onclick="logout()">Logout</button>
+        <button id="toggleStatusBtn">Zatvori prijave</button>
+        <button id="logoutBtn">Logout</button>
 
         <h2>Redoslijed</h2>
         <ul id="playlist"></ul>
 
-        <button class="play-btn" onclick="pustiSljedece()">▶ Pusti sljedeću</button>
+        <button id="nextBtn">▶ Pusti sljedeću</button>
 
         <div class="status">
             <h2 id="now">🎤 Sada pjeva: —</h2>
@@ -56,6 +56,8 @@
 <script src="script.js"></script>
 </body>
 </html>
+
+
 
 
 
